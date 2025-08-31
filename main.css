@@ -1,0 +1,105 @@
+/* Body va animatsion gradient */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    background: linear-gradient(270deg, red, yellow, green, blue, orange, black);
+    background-size: 800% 800%;
+    animation: gradientMove 60s ease infinite reverse;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Container */
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* Sarlavhalar */
+h1, h2 {
+    margin: 0 0 20px;
+    color: #333;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+h2 { font-weight: 500; font-size: 1.8rem; }
+
+/* Inputlar */
+.input-group {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+input[type="number"] {
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    padding: 10px;
+    width: 100px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="number"]:focus {
+    border-color: #6a11cb;
+    box-shadow: 0 0 8px rgba(106,17,203,0.3);
+    outline: none;
+}
+
+/* Button */
+button#generate {
+    border-radius: 12px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 12px 30px;
+    background: linear-gradient(45deg, #6a11cb, #2575fc);
+    border: none;
+    color: white;
+    margin-top: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+button#generate:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Natija */
+#placeholder {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #2575fc;
+    margin-top: 30px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#placeholder.animate {
+    color: #6a11cb;
+    transform: scale(1.5);
+}
